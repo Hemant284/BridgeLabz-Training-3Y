@@ -1,0 +1,16 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fieldwork Studio | Task Tracker</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="07-task-tracker.css">
+</head>
+<body>
+  <header class="tracker-header py-4"><div class="container d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-3"><div><p class="eyebrow mb-1">Fieldwork Studio</p><h1 class="h2 mb-0">Team task tracker <span class="badge text-bg-primary rounded-pill">3 pending</span></h1></div><button class="btn btn-outline-success" type="button">Completed <span class="badge text-bg-success">4</span></button></div></header>
+  <main class="container py-5"><div class="row g-4"><section class="col-lg-8" aria-labelledby="pending-heading"><div class="d-flex justify-content-between align-items-center mb-3"><h2 id="pending-heading" class="h4 mb-0">Pending tasks</h2><span class="text-secondary small">Week of June 16</span></div>
+    <!-- list-group separates tasks; priority badges make urgency visible without relying on color alone. --><ul class="list-group task-list"><li class="list-group-item d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-3"><div><h3 class="h6 mb-1">Send the Alder School planting plan</h3><p class="small text-secondary mb-0">Due today · Maya Chen</p></div><span class="badge text-bg-danger">High</span></li><li class="list-group-item d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-3"><div><h3 class="h6 mb-1">Review volunteer sign-up copy</h3><p class="small text-secondary mb-0">Due Wednesday · Theo Brooks</p></div><span class="badge text-bg-warning">Medium</span></li><li class="list-group-item d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-3"><div><h3 class="h6 mb-1">Archive May workshop photos</h3><p class="small text-secondary mb-0">Due Friday · Jordan Lee</p></div><span class="badge text-bg-info">Low</span></li></ul>
+  </section><aside class="col-lg-4"><article class="card shadow-sm"><div class="card-body"><h2 class="h5">A steady week</h2><p class="text-secondary">Three open tasks are ready to move forward. The next team check-in is Thursday at 9:30 am.</p><a class="btn btn-success" href="mailto:team@fieldwork.example">Ask for help</a></div></article></aside></div></main>
+  <footer class="container border-top py-4 text-secondary">Fieldwork Studio · Shared work, clear next steps.</footer>
+</body>
+</html>

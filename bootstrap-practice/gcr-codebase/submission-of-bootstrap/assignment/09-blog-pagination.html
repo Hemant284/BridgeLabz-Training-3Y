@@ -1,0 +1,18 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Common Thread | Stories from our city</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="09-blog-pagination.css">
+</head>
+<body>
+  <header class="journal-header py-5"><div class="container"><p class="eyebrow">Common Thread · A neighborhood journal</p><h1 class="display-4 fw-bold">Stories that bring us closer.</h1><p class="lead col-lg-8">Notes from the makers, cooks, teachers, and neighbors shaping life on our side of town.</p></div></header>
+  <main class="container py-5"><section class="row g-4" aria-label="Current articles"><article class="col-md-6"><div class="story-card p-4 h-100"><p class="eyebrow">People · 5 min read</p><h2 class="h3">The Saturday table that feeds a block</h2><p>Each week, volunteers turn extra produce into a warm lunch and a reason to linger. We joined them for prep, stories, and one very popular peach cake.</p><a href="#older" class="link-primary">Read this story</a></div></article><article class="col-md-6"><div class="story-card p-4 h-100"><p class="eyebrow">Places · 3 min read</p><h2 class="h3">A pocket park finds its voice</h2><p>From a chalkboard poetry wall to a pollinator bed, a quiet corner is becoming a meeting place for people of every age.</p><a href="#newer" class="link-primary">Read this story</a></div></article></section>
+    <nav class="mt-5" aria-label="Blog pages"><!-- justify-content-center centers Bootstrap's flex-based pagination across the available width. --><ul class="pagination justify-content-center"><li class="page-item"><a class="page-link" href="#older">Previous</a></li><li class="page-item active" aria-current="page"><a class="page-link" href="#page-1">1</a></li><li class="page-item"><a class="page-link" href="#page-2">2</a></li><li class="page-item"><a class="page-link" href="#newer">Next</a></li></ul></nav>
+    <div class="d-flex justify-content-between gap-3 mt-4"><a id="older" class="btn btn-outline-secondary" href="#older-posts">Older Posts</a><a id="newer" class="btn btn-outline-secondary" href="#newer-posts">Newer Posts</a></div>
+    <section id="older-posts" class="visually-hidden"><h2>Older stories</h2><p>Read previous editions in the Common Thread archive.</p></section><section id="newer-posts" class="visually-hidden"><h2>Newer stories</h2><p>The next edition arrives on Friday.</p></section>
+  </main>
+  <footer class="container border-top py-4 text-secondary">Common Thread · New stories every Friday · Tacoma, Washington</footer>
+</body>
+</html>

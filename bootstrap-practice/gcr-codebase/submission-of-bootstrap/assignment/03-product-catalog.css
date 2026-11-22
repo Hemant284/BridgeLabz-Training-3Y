@@ -1,0 +1,3 @@
+body{color:#283b32;background:#fbfaf7}.catalog-header{background:#e8efe7}.eyebrow{color:#66806a;text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;font-weight:700}.product-card{border:1px solid #e8e7df;border-radius:.9rem;overflow:hidden;transition:transform .2s ease,box-shadow .2s ease}.product-card:hover{transform:translateY(-5px);box-shadow:0 1rem 2rem #172d2020!important}.product-image{height:190px;object-fit:cover}.btn-outline-success{--bs-btn-color:#42694a;--bs-btn-border-color:#42694a;--bs-btn-hover-bg:#42694a;--bs-btn-hover-border-color:#42694a}
+/* Keep the required md grid class while showing two products on tablet widths. */
+@media (min-width: 768px) and (max-width: 991.98px){.product-column{width:50%}}
