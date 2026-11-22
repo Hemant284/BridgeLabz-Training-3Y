@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Classes Assignments</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header>
+      <p>JavaScript Practice</p>
+      <h1>Classes, Objects, and Forms</h1>
+      <p>Open the browser console to see output for the console-based questions.</p>
+    </header>
+    <main>
+      <section>
+        <h2>Q2. Student Form Validator</h2>
+        <form id="student-form" novalidate>
+          <label for="student-name">Name</label>
+          <input id="student-name" name="name">
+          <small id="student-name-error" class="error"></small>
+          <label for="student-email">Email</label>
+          <input id="student-email" name="email">
+          <small id="student-email-error" class="error"></small>
+          <label for="student-phone">Phone</label>
+          <input id="student-phone" name="phone">
+          <small id="student-phone-error" class="error"></small>
+          <label for="student-password">Password</label>
+          <input id="student-password" name="password" type="password">
+          <small id="student-password-error" class="error"></small>
+          <button type="submit">Validate student</button>
+          <p id="student-form-result" role="status"></p>
+        </form>
+      </section>
+
+      <section>
+        <h2>Q3. Library Management</h2>
+        <ul id="available-books"></ul>
+        <form id="issue-book-form">
+          <label for="book-isbn">ISBN to issue</label>
+          <input id="book-isbn" name="isbn" required>
+          <button type="submit">Issue book</button>
+        </form>
+        <p id="library-result" role="status"></p>
+      </section>
+
+      <section>
+        <h2>Q4. Custom Form Builder</h2>
+        <div id="generated-form-container"></div>
+        <pre id="generated-form-result"></pre>
+      </section>
+
+      <section>
+        <h2>Q5. Movie Ticket Booking</h2>
+        <form id="movie-booking-form" novalidate>
+          <label for="booking-name">Name</label>
+          <input id="booking-name" name="name">
+          <small id="booking-name-error" class="error"></small>
+          <label for="booking-email">Email</label>
+          <input id="booking-email" name="email">
+          <small id="booking-email-error" class="error"></small>
+          <label for="booking-seats">Seats (1-10)</label>
+          <input id="booking-seats" name="seats" type="number" min="1" max="10">
+          <small id="booking-seats-error" class="error"></small>
+          <button type="submit">Book tickets</button>
+        </form>
+        <pre id="booking-result"></pre>
+      </section>
+
+      <section>
+        <h2>Q7. Login Form Validation</h2>
+        <form id="login-form" novalidate>
+          <label for="login-username">Username</label>
+          <input id="login-username" name="username">
+          <small id="login-username-error" class="error"></small>
+          <label for="login-password">Password</label>
+          <input id="login-password" name="password" type="password">
+          <small id="login-password-error" class="error"></small>
+          <button type="submit">Log in</button>
+          <p id="login-result" role="status"></p>
+        </form>
+      </section>
+
+      <section>
+        <h2>Q8. Dynamic Object Updater</h2>
+        <form id="user-update-form">
+          <label for="user-name">Name</label>
+          <input id="user-name" name="name">
+          <label for="user-email">Email</label>
+          <input id="user-email" name="email">
+          <label for="user-age">Age</label>
+          <input id="user-age" name="age" type="number">
+          <button type="submit">Update user</button>
+        </form>
+        <pre id="user-details"></pre>
+      </section>
+    </main>
+    <script src="q1-ecommerce-product-manager.js" defer></script>
+    <script src="q2-student-form-validator.js" defer></script>
+    <script src="q3-library-management.js" defer></script>
+    <script src="q4-custom-form-builder.js" defer></script>
+    <script src="q5-movie-ticket-booking.js" defer></script>
+    <script src="q6-employee-management.js" defer></script>
+    <script src="q7-login-form-validation.js" defer></script>
+    <script src="q8-dynamic-object-updater.js" defer></script>
+    <script src="q9-shopping-cart-coupon.js" defer></script>
+  </body>
+</html>
