@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Feedback</title>
+  </head>
+  <body>
+    <main>
+      <h1>Share Your Feedback</h1>
+      <form method="post" action="#">
+        <label for="feedback">Your feedback</label>
+        <textarea id="feedback" name="feedback" rows="5" required></textarea>
+
+        <fieldset>
+          <legend>Rate your experience</legend>
+          <label><input type="radio" name="rating" value="good" required> Good</label>
+          <label><input type="radio" name="rating" value="average"> Average</label>
+          <label><input type="radio" name="rating" value="poor"> Poor</label>
+        </fieldset>
+
+        <button type="submit">Send Feedback</button>
+      </form>
+    </main>
+  </body>
+</html>

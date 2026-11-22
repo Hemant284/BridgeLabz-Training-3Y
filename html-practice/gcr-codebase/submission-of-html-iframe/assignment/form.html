@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit Form to an iFrame</title>
+  </head>
+  <body>
+    <main>
+      <h1>Simple Form Submission</h1>
+      <form action="result.html" method="get" target="submissionResult">
+        <label for="visitor-name">Name</label>
+        <input id="visitor-name" name="name" type="text" required>
+        <button type="submit">Submit</button>
+      </form>
+      <iframe
+        src="result.html"
+        name="submissionResult"
+        title="Form submission result"
+        width="100%"
+        height="200">
+        <p><a href="result.html">Open the result page</a>.</p>
+      </iframe>
+    </main>
+  </body>
+</html>

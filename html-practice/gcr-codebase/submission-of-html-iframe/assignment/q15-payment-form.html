@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Form Demo</title>
+  </head>
+  <body>
+    <main>
+      <h1>Payment Details</h1>
+      <p>This is a form-markup exercise. Do not enter real payment information.</p>
+      <form action="#" method="post">
+        <label for="cardholder">Cardholder Name</label>
+        <input id="cardholder" name="cardholder" type="text" autocomplete="cc-name" required>
+
+        <label for="card-number">Card Number</label>
+        <input id="card-number" name="cardNumber" type="text" inputmode="numeric" autocomplete="cc-number" required>
+
+        <label for="expiry-date">Expiry Date</label>
+        <input id="expiry-date" name="expiry" type="month" autocomplete="cc-exp" required>
+
+        <label for="cvv">CVV</label>
+        <input id="cvv" name="cvv" type="password" inputmode="numeric" autocomplete="cc-csc" required>
+
+        <button type="submit">Pay Now</button>
+      </form>
+    </main>
+  </body>
+</html>

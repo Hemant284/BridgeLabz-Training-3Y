@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Form</title>
+  </head>
+  <body>
+    <main>
+      <h1>Log In</h1>
+      <form action="#" method="post">
+        <label for="username">Username</label>
+        <input id="username" name="username" type="text" autocomplete="username" required>
+
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
+
+        <!-- A real CSRF token is generated and verified by a server; this value is a placeholder only. -->
+        <input type="hidden" name="csrfToken" value="DUMMY-CSRF-TOKEN">
+        <button type="submit">Log In</button>
+      </form>
+    </main>
+  </body>
+</html>
