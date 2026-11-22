@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browser demos for nine JavaScript DOM assignments.">
+    <title>JavaScript DOM Assignments</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="theme-light">
+    <header class="page-header">
+      <p class="eyebrow">JavaScript Practice</p>
+      <h1>DOM Assignments</h1>
+      <p>Nine interactive examples using HTML, CSS, and core JavaScript.</p>
+    </header>
+
+    <main>
+      <section class="demo-card" aria-labelledby="q1-title">
+        <p class="question-number">Question 1</p>
+        <h2 id="q1-title">Dynamic Product List Manager</h2>
+        <form id="product-form" class="inline-form">
+          <label class="sr-only" for="product-name">Product name</label>
+          <input id="product-name" name="productName" type="text" placeholder="Enter a product" required>
+          <button type="submit">Add product</button>
+        </form>
+        <ul id="product-list" class="product-list" aria-label="Products"></ul>
+        <p class="hint">Edit a product and click elsewhere to save automatically.</p>
+      </section>
+
+      <section class="demo-card" aria-labelledby="q2-title">
+        <p class="question-number">Question 2</p>
+        <h2 id="q2-title">Live Character Counter</h2>
+        <label for="character-input">Message (maximum 100 characters)</label>
+        <textarea id="character-input" maxlength="100" rows="4" placeholder="Start typing..."></textarea>
+        <div class="counter-row">
+          <output id="character-counter" class="character-counter" aria-live="polite">100 characters remaining</output>
+          <button id="reset-character-input" class="button-secondary" type="button">Reset</button>
+        </div>
+      </section>
+
+      <section class="demo-card" aria-labelledby="q3-title">
+        <p class="question-number">Question 3</p>
+        <h2 id="q3-title">Multi-Step Form</h2>
+        <form id="multi-step-form" novalidate>
+          <p id="step-indicator" class="hint" aria-live="polite">Step 1 of 3</p>
+          <fieldset class="form-step" data-step="0">
+            <legend>Your name</legend>
+            <label for="step-name">Name</label>
+            <input id="step-name" name="name" type="text" autocomplete="name" required>
+            <p class="field-error" data-step-error></p>
+          </fieldset>
+          <fieldset class="form-step" data-step="1" hidden>
+            <legend>Your email</legend>
+            <label for="step-email">Email</label>
+            <input id="step-email" name="email" type="email" autocomplete="email" required>
+            <p class="field-error" data-step-error></p>
+          </fieldset>
+          <fieldset class="form-step" data-step="2" hidden>
+            <legend>Create a password</legend>
+            <label for="step-password">Password</label>
+            <input id="step-password" name="password" type="password" minlength="6" autocomplete="new-password" required>
+            <p class="field-error" data-step-error></p>
+          </fieldset>
+          <div class="button-row">
+            <button id="step-back" class="button-secondary" type="button" hidden>Back</button>
+            <button id="step-next" type="button">Next</button>
+          </div>
+          <p id="form-summary" class="success-message" aria-live="polite" hidden></p>
+        </form>
+      </section>
+
+      <section class="demo-card" aria-labelledby="q4-title">
+        <p class="question-number">Question 4</p>
+        <h2 id="q4-title">Theme Switcher</h2>
+        <p>Choose a theme. The active theme is stored in the body's <code>data-theme</code> attribute.</p>
+        <div class="button-row">
+          <button type="button" data-theme-button="light">Light</button>
+          <button type="button" data-theme-button="dark">Dark</button>
+          <button type="button" data-theme-button="blue">Blue</button>
+        </div>
+      </section>
+
+      <section class="demo-card" aria-labelledby="q5-title">
+        <p class="question-number">Question 5</p>
+        <h2 id="q5-title">Image Gallery with Modal Preview</h2>
+        <div id="image-gallery" class="image-gallery">
+          <button class="gallery-image" type="button" aria-label="Preview a mountain lake">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="Mountain lake surrounded by green hills">
+          </button>
+          <button class="gallery-image" type="button" aria-label="Preview a forest">
+            <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="Sunlight filtering through a forest">
+          </button>
+          <button class="gallery-image" type="button" aria-label="Preview a coastline">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="Blue ocean waves along a sandy beach">
+          </button>
+          <button class="gallery-image" type="button" aria-label="Preview a desert">
+            <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="Dunes in a warm desert landscape">
+          </button>
+          <button class="gallery-image" type="button" aria-label="Preview a city">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="City buildings at night">
+          </button>
+          <button class="gallery-image" type="button" aria-label="Preview a waterfall">
+            <img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="Waterfall flowing into a pool">
+          </button>
+        </div>
+        <div id="gallery-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
+          <div class="modal-panel">
+            <button id="close-gallery-modal" class="modal-close" type="button" aria-label="Close preview">&times;</button>
+            <img id="modal-image" src="" alt="">
+          </div>
+        </div>
+      </section>
+
+      <section class="demo-card" aria-labelledby="q6-title">
+        <p class="question-number">Question 6</p>
+        <h2 id="q6-title">Real-Time Student Table Filter</h2>
+        <label for="student-search">Search students</label>
+        <input id="student-search" type="search" placeholder="Search by name, branch, or CGPA">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th scope="col">Name</th><th scope="col">Branch</th><th scope="col">CGPA</th></tr>
+            </thead>
+            <tbody id="student-rows">
+              <tr><td>Aarav Sharma</td><td>Computer Science</td><td>8.7</td></tr>
+              <tr><td>Diya Patel</td><td>Electronics</td><td>9.1</td></tr>
+              <tr><td>Kabir Mehta</td><td>Mechanical</td><td>7.8</td></tr>
+              <tr><td>Anaya Singh</td><td>Computer Science</td><td>8.3</td></tr>
+              <tr><td>Rohan Das</td><td>Civil</td><td>7.4</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p id="no-student-results" class="hint" role="status" hidden>No results found</p>
+      </section>
+
+      <section class="demo-card" aria-labelledby="q7-title">
+        <p class="question-number">Question 7</p>
+        <h2 id="q7-title">Mouse Path and Coordinates</h2>
+        <p id="mouse-coordinates" class="hint" aria-live="polite">Move your pointer inside the box.</p>
+        <div id="mouse-box" class="mouse-box" role="img" aria-label="400 by 400 pixel mouse tracking area"></div>
+        <p class="hint">Double-click inside the box to place a red dot.</p>
+      </section>
+
+      <section class="demo-card" aria-labelledby="q8-title">
+        <p class="question-number">Question 8</p>
+        <h2 id="q8-title">Custom Dropdown</h2>
+        <div id="custom-dropdown" class="custom-dropdown">
+          <button id="dropdown-toggle" class="dropdown-toggle" type="button" aria-haspopup="listbox" aria-expanded="false">Choose a language</button>
+          <div id="dropdown-options" class="dropdown-options" role="listbox" aria-label="Languages" hidden>
+            <button type="button" role="option" data-option="JavaScript">JavaScript</button>
+            <button type="button" role="option" data-option="HTML">HTML</button>
+            <button type="button" role="option" data-option="CSS">CSS</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="demo-card" aria-labelledby="q9-title">
+        <p class="question-number">Question 9</p>
+        <h2 id="q9-title">Form Submit Blocker and Live Errors</h2>
+        <form id="validation-form" novalidate>
+          <div class="form-field">
+            <label for="validation-name">Name</label>
+            <input id="validation-name" name="name" type="text" autocomplete="name" aria-describedby="name-error" required>
+            <small id="name-error" class="field-error"></small>
+          </div>
+          <div class="form-field">
+            <label for="validation-email">Email</label>
+            <input id="validation-email" name="email" type="text" autocomplete="email" aria-describedby="email-error" required>
+            <small id="email-error" class="field-error"></small>
+          </div>
+          <div class="form-field">
+            <label for="validation-password">Password</label>
+            <input id="validation-password" name="password" type="password" autocomplete="new-password" aria-describedby="password-error" required>
+            <small id="password-error" class="field-error"></small>
+          </div>
+          <button type="submit">Submit form</button>
+          <p id="validation-success" class="success-message" aria-live="polite" hidden>Form Submitted Successfully</p>
+        </form>
+      </section>
+    </main>
+
+    <script src="q1-dynamic-product-list-manager.js" defer></script>
+    <script src="q2-live-character-counter.js" defer></script>
+    <script src="q3-multi-step-form.js" defer></script>
+    <script src="q4-theme-switcher.js" defer></script>
+    <script src="q5-image-gallery-modal.js" defer></script>
+    <script src="q6-realtime-table-filter.js" defer></script>
+    <script src="q7-mouse-coordinates.js" defer></script>
+    <script src="q8-custom-dropdown.js" defer></script>
+    <script src="q9-form-validation.js" defer></script>
+  </body>
+</html>
