@@ -1,0 +1,5 @@
+/* Local, dependency-free class and selector exercises. */
+*{box-sizing:border-box}body{margin:0;color:#1b2b42;background:#f2f6fb;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}main{width:min(100% - 2rem,72rem);margin:1rem auto 3rem}h1{font-size:clamp(1.8rem,4vw,2.7rem);color:#18385b;line-height:1.15}.intro{max-width:68ch;color:#53657c;margin:0 0 1.5rem}.page-kicker,.page-footer{padding:.7rem 1rem;color:#506078;font-size:.9rem}.page-kicker p,.page-footer p{margin:0}
+/* Required technique: Content-Box and Border-Box. */
+/* Same declared width and padding make the sizing models easy to compare. */
+.sizing-row{display:flex;justify-content:center;align-items:stretch;gap:1rem;flex-wrap:wrap}.sizing{width:18rem;padding:1.5rem;border:5px solid #355f8d;border-radius:.8rem}.content{box-sizing:content-box;background:#e5f1ff}.border{box-sizing:border-box;border-color:#3e806c;background:#e5f6ed}.sizing h2{margin-top:0;font-size:1.2rem}@media(max-width:650px){.sizing-row{flex-direction:column;align-items:center}.sizing{max-width:100%}}

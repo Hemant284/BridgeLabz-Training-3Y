@@ -1,0 +1,5 @@
+/* Local CSS model exercises; no external resources. */
+*{box-sizing:border-box}body{margin:0;color:#1b2b42;background:#f2f6fb;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}main{width:min(100% - 2rem,72rem);margin:1rem auto 3rem}h1{font-size:clamp(1.8rem,4vw,2.7rem);color:#18385b;line-height:1.15}.intro{max-width:68ch;color:#53657c;margin:0 0 1.5rem}.page-kicker,.page-footer{padding:.7rem 1rem;color:#506078;font-size:.9rem}.page-kicker p,.page-footer p{margin:0}
+/* Required technique: Border Styles and Hover Transitions. */
+/* Flex row compares border styles; hover animates the border color. */
+.border-row{display:flex;gap:1rem;flex-wrap:wrap}.sample{flex:1 1 11rem;min-height:10rem;padding:1rem 1.5rem;border-radius:1rem;background:white;border-color:#58749b;transition:border-color .3s ease}.sample h2{margin-top:0;font-size:1.15rem}.solid{border:4px solid #58749b}.dashed{border:4px dashed #58749b;padding:1.7rem}.double{border:6px double #58749b;border-radius:2rem;padding:1.2rem}.groove{border:7px groove #58749b;padding:2rem}.sample:hover{border-color:#d27642}

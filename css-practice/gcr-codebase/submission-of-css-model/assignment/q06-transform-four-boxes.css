@@ -1,0 +1,5 @@
+/* Local CSS model exercises; no external resources. */
+*{box-sizing:border-box}body{margin:0;color:#1b2b42;background:#f2f6fb;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}main{width:min(100% - 2rem,72rem);margin:1rem auto 3rem}h1{font-size:clamp(1.8rem,4vw,2.7rem);color:#18385b;line-height:1.15}.intro{max-width:68ch;color:#53657c;margin:0 0 1.5rem}.page-kicker,.page-footer{padding:.7rem 1rem;color:#506078;font-size:.9rem}.page-kicker p,.page-footer p{margin:0}
+/* Required technique: Four Transforming Boxes. */
+/* All four transform examples transition every property with the requested timing. */
+.transform-boxes{display:flex;justify-content:center;gap:2rem;flex-wrap:wrap;padding:2rem}.transform-boxes article{width:10rem;aspect-ratio:1;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.4rem;border-radius:1rem;color:white;background:#35678b;transition:all .4s ease}.transform-boxes article:nth-child(even){background:#79558c}.rotate:hover{transform:rotate(12deg)}.scale:hover{transform:scale(1.12)}.translate:hover{transform:translate(10px,-10px)}.skew:hover{transform:skew(-8deg)}

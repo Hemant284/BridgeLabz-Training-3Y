@@ -1,0 +1,5 @@
+/* Local, semantic CSS basics exercises. */
+*{box-sizing:border-box}body{margin:0;color:#1b2b42;background:#f2f6fb;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}main{width:min(100% - 2rem,72rem);margin:1rem auto 3rem}h1{font-size:clamp(1.8rem,4vw,2.7rem);color:#18385b;line-height:1.15}.intro{max-width:68ch;color:#53657c;margin:0 0 1.5rem}.page-kicker,.page-footer{padding:.7rem 1rem;color:#506078;font-size:.9rem}.page-kicker p,.page-footer p{margin:0}
+/* Required technique: Team Profile Cards. */
+/* Flex cards share the box model and highlight the team lead. */
+.team-grid{display:flex;gap:1.25rem;align-items:stretch}.team-card{flex:1;padding:1rem;border:1px solid #d2ddeb;border-radius:1rem;background:white;box-shadow:0 5px 16px #16314f1b}.team-card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:.7rem}.team-card h2{margin:.75rem 0 .1rem}.team-card p{margin:.25rem 0}.team-card.lead{border:3px solid #ba8a39;background:#fff8e9;box-shadow:0 10px 24px #74501d30}@media(max-width:600px){.team-grid{flex-direction:column}}

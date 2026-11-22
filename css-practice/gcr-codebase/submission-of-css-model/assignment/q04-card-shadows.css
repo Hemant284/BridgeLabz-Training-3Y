@@ -1,0 +1,5 @@
+/* Local CSS model exercises; no external resources. */
+*{box-sizing:border-box}body{margin:0;color:#1b2b42;background:#f2f6fb;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}main{width:min(100% - 2rem,72rem);margin:1rem auto 3rem}h1{font-size:clamp(1.8rem,4vw,2.7rem);color:#18385b;line-height:1.15}.intro{max-width:68ch;color:#53657c;margin:0 0 1.5rem}.page-kicker,.page-footer{padding:.7rem 1rem;color:#506078;font-size:.9rem}.page-kicker p,.page-footer p{margin:0}
+/* Required technique: Card Shadows and Lift. */
+/* Flex cards compare shadow styles; hover lifts and increases elevation. */
+.shadow-row{display:flex;gap:1rem;flex-wrap:wrap}.shadow-card{flex:1 1 13rem;padding:1.4rem;border-radius:1rem;background:white;transition:transform .25s ease,box-shadow .25s ease}.shadow-card h2{text-shadow:1px 2px 3px #26486b45}.soft{box-shadow:0 3px 12px #1e38551c}.bold{box-shadow:0 8px 22px #1e38553b}.inset{box-shadow:inset 0 0 12px #1e38552e}.shadow-card:hover{transform:translateY(-7px);box-shadow:0 16px 30px #1e38554a}

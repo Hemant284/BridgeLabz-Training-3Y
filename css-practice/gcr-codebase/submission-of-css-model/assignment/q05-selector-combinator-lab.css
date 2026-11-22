@@ -1,0 +1,12 @@
+/* Local CSS model exercises; no external resources. */
+*{box-sizing:border-box}body{margin:0;color:#1b2b42;background:#f2f6fb;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}main{width:min(100% - 2rem,72rem);margin:1rem auto 3rem}h1{font-size:clamp(1.8rem,4vw,2.7rem);color:#18385b;line-height:1.15}.intro{max-width:68ch;color:#53657c;margin:0 0 1.5rem}.page-kicker,.page-footer{padding:.7rem 1rem;color:#506078;font-size:.9rem}.page-kicker p,.page-footer p{margin:0}
+/* Required technique: Selectors and Combinator Lab. */
+/* Attribute selector matches a text input. */
+input[type=text]{padding:.5rem;border:1px solid #8a9bb1} /* Attribute prefix matches secure links. */
+a[href^="https"]{color:#177252} /* Hover, focus, and nth-child pseudo-classes. */
+a:hover{color:#ad3b54}input:focus{outline:3px solid #e8ad51}li:nth-child(odd){background:#e8f0fa} /* Pseudo-elements add decorative content. */
+h2::before{content:"? ";color:#be7b31}.selector-card::after{content:"End of selector card";display:block;margin-top:.7rem;color:#69798c;font-size:.8rem} /* Child selector matches immediate p children. */
+.selector-card>p{padding:.35rem;background:#f1f5fa} /* Adjacent sibling selects p after h2. */
+h2+p{font-weight:800} /* General sibling selector reaches following list. */
+h2~ul{border-left:3px solid #6687ae} /* Descendant selector reaches aside p. */
+aside p{padding:1rem;background:white}

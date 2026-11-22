@@ -1,0 +1,5 @@
+/* Local, responsive exercise; no external assets or libraries. */
+*{box-sizing:border-box}body{margin:0;color:#1b2b42;background:#f2f6fb;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}main{width:min(100% - 2rem,72rem);margin:1rem auto 3rem}h1{font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.15;color:#18385b}.intro{max-width:68ch;color:#53657c;margin:0 0 1.5rem}.page-kicker,.page-footer{padding:.7rem 1rem;color:#506078;font-size:.9rem}.page-kicker p,.page-footer p{margin:0}
+/* Required technique: Four-Card Breakpoint Layout. */
+/* Equal flex gaps and card padding at desktop, tablet, and phone widths. */
+.cards{display:flex;flex-wrap:wrap;gap:1.25rem}.card{flex:1 1 calc(25% - 1.25rem);min-width:0;padding:1.4rem;background:#fff;border:1px solid #d6e0ed;border-radius:1rem;transition:background .25s ease}.card:hover{background:#dcecff}.card span{color:#3a67a4;font-weight:900}.card h2{margin:.5rem 0}@media(max-width:900px){.card{flex-basis:calc(50% - 1.25rem)}}@media(max-width:600px){.cards{flex-direction:column}.card{flex-basis:auto}}
